@@ -1,0 +1,13 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio / VS Code / VSCodium
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs & local configs
+*.log
+*.cfg
